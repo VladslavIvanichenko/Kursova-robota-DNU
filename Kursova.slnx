@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Kursova/Kursova.vcxproj" Id="b9078337-e008-4747-9e2b-92d4ed10c1e9" />
+</Solution>
